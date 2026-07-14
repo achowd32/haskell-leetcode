@@ -41,7 +41,7 @@ function buildHarness(problem, userCode) {
 module Main where
 
 import Data.List (sort, sortBy, group, nub, foldl')
-import Data.Char (ord, chr, toLower, toUpper)
+import Data.Char (ord, chr, toLower, toUpper, isAlpha, isDigit, isAlphaNum, isSpace, digitToInt)
 import qualified Data.Map as Map
 import Data.Map (Map)
 import qualified Data.Set as Set

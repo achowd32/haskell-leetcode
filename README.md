@@ -4,7 +4,7 @@ Solve classic interview problems, except the only language on offer is Haskell.
 You write a pure function in the browser, hit **Run & Submit**, and the server
 compiles and runs it against a suite of test cases with real GHC.
 
-Note: this project is vibecoded slop! This is not a serious project that reflects my abilities - I literally just wanted a way to do LeetCode problems in Haskell.
+**Note: this project is vibecoded slop! This is not a serious project that reflects my abilities - I literally just wanted a way to do LeetCode problems in Haskell.**
 
 Problems and test cases taken from https://github.com/lyn-boyu/neetcode-150, which sources from the Neetcode 150.
 
