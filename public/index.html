@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>λ Haskell Code — a LeetCode clone for Haskell</title>
+    <link rel="stylesheet" href="/vendor/codemirror/lib/codemirror.css" />
+    <link rel="stylesheet" href="/vendor/codemirror/theme/material-darker.css" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">λ</span>
+        <span class="brand-name">HaskellCode</span>
+        <span class="brand-tag">LeetCode, but every answer is a pure function</span>
+      </div>
+      <a class="ghc-badge" href="https://www.haskell.org/" target="_blank" rel="noopener">GHC&nbsp;9.6</a>
+    </header>
+
+    <main class="layout">
+      <!-- Problem list -->
+      <aside class="sidebar">
+        <h2 class="sidebar-title">Problems</h2>
+        <ul id="problem-list" class="problem-list"></ul>
+      </aside>
+
+      <!-- Problem description -->
+      <section class="description" id="description">
+        <div class="placeholder">Loading problems…</div>
+      </section>
+
+      <!-- Editor + results -->
+      <section class="workspace">
+        <div class="editor-header">
+          <span id="editor-fn" class="editor-fn"></span>
+          <div class="editor-actions">
+            <button id="reset-btn" class="btn btn-ghost" title="Restore starter code">Reset</button>
+            <button id="run-btn" class="btn btn-primary">Run&nbsp;&amp;&nbsp;Submit ▸</button>
+          </div>
+        </div>
+        <div class="editor-wrap">
+          <textarea
+            id="editor"
+            spellcheck="false"
+            autocomplete="off"
+            autocapitalize="off"
+            wrap="off"
+          ></textarea>
+        </div>
+        <div id="results" class="results">
+          <div class="results-idle">Write your solution and hit <b>Run &amp; Submit</b>.</div>
+        </div>
+      </section>
+    </main>
+
+    <!-- CodeMirror 5 (vendored) — must load before app.js -->
+    <script src="/vendor/codemirror/lib/codemirror.js"></script>
+    <script src="/vendor/codemirror/mode/haskell.js"></script>
+    <script src="/vendor/codemirror/addon/matchbrackets.js"></script>
+    <script src="/vendor/codemirror/addon/active-line.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

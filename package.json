@@ -1,0 +1,9 @@
+{
+  "name": "haskell-code",
+  "version": "0.1.0",
+  "description": "A LeetCode clone where every problem is solved in Haskell.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
